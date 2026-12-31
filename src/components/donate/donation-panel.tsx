@@ -35,7 +35,7 @@ export function DonationPanel() {
         <fieldset className="mt-10">
           <legend className="display text-heading">How much?</legend>
           <div className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
-            {campaign.suggestedAmounts.map((a) => <button key={a} type="button" aria-pressed={!custom && amount === a} onClick={() => { setAmount(a); setCustom(""); }} className={cn("min-h-14 rounded-[3px] border text-lg font-semibold tabular-nums transition-colors", !custom && amount === a ? "border-emerald bg-emerald text-white" : "border-ink/40 hover:border-ink")}>{naira(a)}</button>)}
+            {campaign.suggestedAmounts.map((a) => <button key={a} type="button" aria-pressed={!custom && amount === a} onClick={() => { setAmount(a); setCustom(""); }} className={cn("min-h-14 rounded-full border text-lg font-semibold tabular-nums transition-colors", !custom && amount === a ? "border-emerald bg-emerald text-white" : "border-ink/40 hover:border-ink")}>{naira(a)}</button>)}
           </div>
           <label className="mt-4 block"><span className="text-sm font-semibold">Another amount</span>
             <span className="mt-1.5 flex min-h-14 items-center rounded-[3px] border border-ink/50 focus-within:border-emerald"><span aria-hidden className="pl-4 text-lg text-muted">₦</span><input inputMode="numeric" value={custom ? Number(custom).toLocaleString("en-NG") : ""} onChange={(e) => setCustom(e.target.value.replace(/\D/g, "").replace(/^0+/, "").slice(0, 9))} aria-describedby="amount-note" className="min-h-13 w-full bg-transparent px-3 text-lg tabular-nums outline-none" /></span>

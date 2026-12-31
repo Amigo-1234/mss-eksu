@@ -28,7 +28,7 @@ export function HeroSection() {
             {site.legalName}
             <span className="block text-ivory/75">{site.branch}</span>
           </p>
-          <h1 className="display relative z-10 mt-4 whitespace-nowrap text-hero sm:mt-8">
+          <h1 className="display relative z-10 mt-4 whitespace-nowrap text-hero sm:mt-8 lg:text-[min(6.7vw,11.6svh,7rem)] lg:leading-[0.94]">
             <span className="line-up"><span style={d(80)}>Rooted in Faith.</span></span>
             <span className="line-up"><span style={d(200)} className="text-gold-light">United in Purpose.</span></span>
           </h1>

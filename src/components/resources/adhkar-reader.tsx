@@ -65,7 +65,7 @@ export function AdhkarReader({ sets }: { sets: Record<SetId, Dhikr[]> }) {
               <p className="mt-3 text-sm text-muted"><a href={d.href} className="link-line font-semibold text-emerald" {...(d.kind === "hadith" && { target: "_blank", rel: "noopener" })}>{d.reference}</a>{d.kind === "quran" ? `, translation ${d.translator}` : ""}{d.note ? `. Three times, morning and evening: ${d.note}` : ""}</p>
               <div className="mt-5 flex flex-wrap items-center gap-2.5">
                 {counted && (
-                  <button type="button" onClick={() => tap(d)} disabled={complete} className={cn("flex min-h-14 min-w-32 items-center justify-center gap-2 rounded-[3px] px-6 text-lg font-semibold tabular-nums transition-[background-color,transform] active:scale-[0.97]", complete ? "bg-sage text-forest" : "bg-emerald text-white hover:bg-forest")}>
+                  <button type="button" onClick={() => tap(d)} disabled={complete} className={cn("flex min-h-14 min-w-32 items-center justify-center gap-2 rounded-full px-6 text-lg font-semibold tabular-nums transition-[background-color,transform] active:scale-[0.97]", complete ? "bg-sage text-forest" : "bg-emerald text-white hover:bg-forest")}>
                     {complete ? <><Check aria-hidden className="size-5" />Done</> : d.repeat === 1 ? "Mark read" : `${n} / ${d.repeat}`}<span className="sr-only">, {d.title}</span>
                   </button>
                 )}

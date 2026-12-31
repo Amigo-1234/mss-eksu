@@ -8,7 +8,7 @@ import { cacheLife } from "next/cache";
 import type { Article, EventItem, Surah, SurahMeta } from "@/types/content";
 import { articles } from "@/data/news";
 import { events } from "@/data/events";
-import collections from "@/data/generated/collections.json";
+import rawCollections from "@/data/generated/collections.json";
 import surahIndex from "@/data/generated/surah-index.json";
 import type { Dhikr, Passage, Reminder } from "@/types/content";
 import { eventState } from "./dates";
@@ -43,9 +43,13 @@ export async function getEvent(slug: string) {
   return events.find((e) => e.slug === slug) ?? null;
 }
 
+/** Ties each pause mark to its word, so a line never begins with a mark on its own. No letter is changed. */
+const tieMarks = <T,>(data: T): T => JSON.parse(JSON.stringify(data).replace(/ (?=[\u06D6-\u06DC])/g, "\u00A0"));
+const collections = tieMarks(rawCollections);
+
 export const surahs = surahIndex as SurahMeta[];
 export async function getSurah(n: number): Promise<Surah> {
-  return (await import(`@/data/generated/quran/${n}.json`)).default as Surah;
+  return tieMarks((await import(`@/data/generated/quran/${n}.json`)).default as Surah);
 }
 export const reminders = collections.reminders as Reminder[];
 export const adhkar = collections.adhkar as { morning: Dhikr[]; evening: Dhikr[] };
