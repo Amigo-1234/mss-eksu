@@ -45,3 +45,6 @@ next-env.d.ts
 /later/
 /docs/research/
 /docs/CONTENT-INVENTORY.md
+
+# proposal package, shared by hand
+/MSSN-EKSU-Proposal-Assets*

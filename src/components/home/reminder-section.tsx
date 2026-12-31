@@ -30,14 +30,14 @@ export function ReminderSection({ reminders, renderedAt }: { reminders: Reminder
         <figure key={r.id} className="mt-6 animate-[fade-in_.6s] lg:ml-[16%]">
           <blockquote>
             <p lang="ar" dir="rtl" className="arabic text-right text-[clamp(1.75rem,1.2rem+2.4vw,3.35rem)] text-emerald">{r.arabic}</p>
-            <p className="display mt-8 max-w-[34ch] text-[clamp(1.55rem,1.2rem+1.4vw,2.4rem)] leading-[1.22]">{r.translation}</p>
+            <p className="display mt-5 max-w-[34ch] md:mt-8 text-[clamp(1.55rem,1.2rem+1.4vw,2.4rem)] leading-[1.22]">{r.translation}</p>
           </blockquote>
-          <figcaption className="mt-6 text-ink/80">
+          <figcaption className="mt-4 text-ink md:mt-6/80">
             <Link href={r.href} className="link-line font-semibold text-emerald" {...(r.kind === "hadith" && { target: "_blank", rel: "noopener" })}>{r.reference}</Link>
             <span className="ml-3 text-sm">{r.kind === "quran" ? `Translation: ${r.translator}` : r.translator}</span>
           </figcaption>
         </figure>
-        <div className="mt-8 flex flex-wrap gap-2.5 text-emerald lg:ml-[16%]">
+        <div className="mt-5 flex md:mt-8 flex-wrap gap-2.5 text-emerald lg:ml-[16%]">
           <CopyButton variant="outline" size="sm" text={text} label="Copy" />
           <WhatsAppShare variant="outline" size="sm" text={text} path="/" label="Share" />
           <BookmarkButton variant="outline" size="sm" item={{ id: `reminder-${r.id}`, title: r.reference, excerpt: r.translation, arabic: r.arabic, href: r.href }} />

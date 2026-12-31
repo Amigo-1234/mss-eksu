@@ -57,8 +57,8 @@ export function FlyerMarquee({ flyers }: { flyers: Flyer[] }) {
   }, [embla, playing]);
 
   return (
-    <section aria-labelledby="notices-title" className="overflow-hidden bg-white pb-14 pt-14 lg:pb-20 lg:pt-28">
-      <div className="shell mb-7 flex items-center justify-between gap-6 lg:mb-9">
+    <section aria-labelledby="notices-title" className="overflow-hidden bg-white pb-10 pt-10 lg:pb-20 lg:pt-28">
+      <div className="shell mb-5 flex items-center justify-between gap-6 lg:mb-9">
         <h2 id="notices-title" className="display text-heading text-emerald">From the noticeboard</h2>
         <button type="button" onClick={() => setChoice(!playing)} aria-label={playing ? "Pause the moving flyers" : "Play the moving flyers"}
           className="grid size-12 shrink-0 place-items-center rounded-full border border-emerald/30 text-emerald transition-colors duration-300 hover:border-emerald hover:bg-emerald hover:text-white">
@@ -71,7 +71,7 @@ export function FlyerMarquee({ flyers }: { flyers: Flyer[] }) {
             {flyers.map((f) => (
               <li key={f.id} className="shrink-0 pl-4 lg:pl-6">
                 <Link href={f.href} draggable={false} className="group block w-min">
-                  <span className="block h-[19rem] w-max overflow-hidden rounded-xl bg-stone lg:h-[24rem]">
+                  <span className="block h-[16rem] w-max overflow-hidden rounded-xl bg-stone lg:h-[24rem]">
                     <Image src={f.src} alt={f.alt} width={f.width} height={f.height} draggable={false} sizes="(min-width:1024px) 480px, 380px"
                       className="h-full w-auto max-w-none transition-transform duration-700 ease-out-soft group-hover:scale-[1.03]" />
                   </span>

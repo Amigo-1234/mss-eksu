@@ -4,7 +4,7 @@ import type { Article } from "@/types/content";
 import { cn } from "@/lib/utils";
 import { ArticleMeta } from "./article-meta";
 
-export function ArticleCard({ article, variant = "row" }: { article: Article; variant?: "lead" | "row" }) {
+export function ArticleCard({ article, variant = "row", compact }: { article: Article; variant?: "lead" | "row"; compact?: boolean }) {
   const lead = variant === "lead";
   const img = article.image;
   return (
@@ -19,7 +19,7 @@ export function ArticleCard({ article, variant = "row" }: { article: Article; va
         <h3 className={cn("display mt-1.5", lead ? "max-w-[20ch] text-[clamp(2rem,1.5rem+1.8vw,3.1rem)] leading-[1.04]" : "text-[1.55rem] leading-[1.12]")}>
           <Link href={`/news/${article.slug}`} className="transition-colors after:absolute after:inset-0 group-hover:text-forest">{article.title}</Link>
         </h3>
-        <p className={cn("mt-2 text-muted", lead ? "max-w-[56ch] text-lg" : "hidden text-[0.95rem] sm:block")}>{article.dek}</p>
+        <p className={cn("mt-2 text-muted", lead ? cn("max-w-[56ch] text-lg", compact && "max-sm:hidden") : "hidden text-[0.95rem] sm:block")}>{article.dek}</p>
       </div>
       {!lead && img && (
         <div className="relative aspect-square overflow-hidden bg-stone"><Image src={img.src} alt="" fill sizes="144px" className="object-cover object-top transition-transform duration-[1.2s] ease-out-soft group-hover:scale-105" /></div>

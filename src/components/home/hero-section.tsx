@@ -23,26 +23,26 @@ export function HeroSection() {
       </div>
 
       <div className="shell grid lg:min-h-[min(46rem,calc(100svh-7.75rem))] lg:grid-cols-[minmax(0,1.32fr)_minmax(0,1fr)] lg:gap-10">
-        <div className="flex flex-col justify-center pb-12 pt-10 sm:pt-16 lg:py-16">
+        <div className="flex flex-col justify-center pb-9 pt-8 sm:pt-16 lg:py-16">
           <p className="rise text-[0.95rem] font-medium leading-snug text-gold-light">
             {site.legalName}
             <span className="block text-ivory/75">{site.branch}</span>
           </p>
-          <h1 className="display relative z-10 mt-6 whitespace-nowrap text-hero sm:mt-8">
+          <h1 className="display relative z-10 mt-4 whitespace-nowrap text-hero sm:mt-8">
             <span className="line-up"><span style={d(80)}>Rooted in Faith.</span></span>
             <span className="line-up"><span style={d(200)} className="text-gold-light">United in Purpose.</span></span>
           </h1>
-          <p className="rise mt-6 max-w-[46ch] text-[1.0625rem] leading-relaxed text-ivory/85 sm:mt-8 sm:text-lg" style={d(360)}>
+          <p className="rise mt-5 max-w-[46ch] text-[1.0625rem] leading-relaxed text-ivory/85 sm:mt-8 sm:text-lg" style={d(360)}>
             A welcoming community where Muslim students grow in faith, pursue knowledge and build lasting friendships at Ekiti State University.
           </p>
-          <div className="rise mt-8 flex flex-col gap-3 xs:flex-row xs:flex-wrap sm:mt-9" style={d(460)}>
+          <div className="rise mt-6 flex flex-col gap-3 xs:flex-row xs:flex-wrap sm:mt-9" style={d(460)}>
             <Button asChild variant="gold" size="lg" className="justify-between gap-5 pr-2"><Link href="/about">Explore our community<ButtonSeat className="bg-emerald text-gold-light"><ArrowRight /></ButtonSeat></Link></Button>
             <Button asChild variant="outline" size="lg"><Link href="/events">Upcoming programmes</Link></Button>
           </div>
         </div>
 
         {/* The doorway. Its foot steps over the threshold into the next section. */}
-        <div className="relative mx-auto w-[min(78%,24rem)] self-end sm:w-[24rem] lg:mx-0 lg:mb-[-4.5rem] lg:w-full lg:max-w-[29rem] lg:justify-self-center">
+        <div className="relative mx-auto w-[min(62%,24rem)] self-end sm:w-[24rem] lg:mx-0 lg:mb-[-4.5rem] lg:w-full lg:max-w-[29rem] lg:justify-self-center">
           <div aria-hidden className="absolute inset-0 overflow-visible text-gold [clip-path:inset(-60%_-60%_0_-60%)] lg:[clip-path:inset(-60%_-60%_4.5rem_-60%)]">
             {reveals.map((r, i) => (
               <div key={i} className="absolute" style={{ inset: r.inset, opacity: r.o }}><ArchOutline animate="load" strokeWidth={0.35} /></div>

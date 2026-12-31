@@ -18,7 +18,7 @@ import { getEvents, getNow, reminders } from "@/lib/content";
 export default async function HomePage() {
   const now = await getNow();
   return (
-    <>
+    <div className="max-md:[--section:3.25rem]">
       <HeroSection />
       <FlyerMarquee flyers={flyers} />
       <QuickAccess />
@@ -32,6 +32,6 @@ export default async function HomePage() {
       <NewsSection />
       <GallerySection />
       <SupportSection />
-    </>
+    </div>
   );
 }

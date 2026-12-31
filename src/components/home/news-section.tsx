@@ -13,9 +13,9 @@ export async function NewsSection() {
           <h2 id="news-title" className="display text-title">From the community</h2>
           <Link href="/news" className="link-line py-1 font-semibold text-emerald">All news</Link>
         </div>
-        <div className="mt-10 grid gap-x-14 gap-y-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
-          <ArticleCard article={lead} variant="lead" />
-          <div className="self-start border-b border-line lg:-mt-6 lg:[&>:first-child]:border-t-0">{rest.map((a) => <ArticleCard key={a.slug} article={a} />)}</div>
+        <div className="mt-6 grid gap-x-14 gap-y-7 md:mt-10 md:gap-y-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+          <ArticleCard article={lead} variant="lead" compact />
+          <div className="self-start max-md:[&>:nth-child(n+3)]:hidden border-b border-line lg:-mt-6 lg:[&>:first-child]:border-t-0">{rest.map((a) => <ArticleCard key={a.slug} article={a} />)}</div>
         </div>
       </div>
     </section>
