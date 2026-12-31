@@ -1,0 +1,1028 @@
+[
+ {
+  "number": 1,
+  "arabicName": "ٱلْفَاتِحَةِ",
+  "name": "Al-Faatiha",
+  "meaning": "The Opening",
+  "revelation": "Makkan",
+  "firstAyah": 1,
+  "count": 7
+ },
+ {
+  "number": 2,
+  "arabicName": "البَقَرَةِ",
+  "name": "Al-Baqara",
+  "meaning": "The Cow",
+  "revelation": "Madinan",
+  "firstAyah": 8,
+  "count": 286
+ },
+ {
+  "number": 3,
+  "arabicName": "آلِ عِمۡرَانَ",
+  "name": "Aal-i-Imraan",
+  "meaning": "The Family of Imraan",
+  "revelation": "Madinan",
+  "firstAyah": 294,
+  "count": 200
+ },
+ {
+  "number": 4,
+  "arabicName": "النِّسَاءِ",
+  "name": "An-Nisaa",
+  "meaning": "The Women",
+  "revelation": "Madinan",
+  "firstAyah": 494,
+  "count": 176
+ },
+ {
+  "number": 5,
+  "arabicName": "المَائـِدَةِ",
+  "name": "Al-Maaida",
+  "meaning": "The Table",
+  "revelation": "Madinan",
+  "firstAyah": 670,
+  "count": 120
+ },
+ {
+  "number": 6,
+  "arabicName": "الأَنۡعَامِ",
+  "name": "Al-An'aam",
+  "meaning": "The Cattle",
+  "revelation": "Makkan",
+  "firstAyah": 790,
+  "count": 165
+ },
+ {
+  "number": 7,
+  "arabicName": "الأَعۡرَافِ",
+  "name": "Al-A'raaf",
+  "meaning": "The Heights",
+  "revelation": "Makkan",
+  "firstAyah": 955,
+  "count": 206
+ },
+ {
+  "number": 8,
+  "arabicName": "الأَنفَالِ",
+  "name": "Al-Anfaal",
+  "meaning": "The Spoils of War",
+  "revelation": "Madinan",
+  "firstAyah": 1161,
+  "count": 75
+ },
+ {
+  "number": 9,
+  "arabicName": "التَّوۡبَةِ",
+  "name": "At-Tawba",
+  "meaning": "The Repentance",
+  "revelation": "Madinan",
+  "firstAyah": 1236,
+  "count": 129
+ },
+ {
+  "number": 10,
+  "arabicName": "يُونُسَ",
+  "name": "Yunus",
+  "meaning": "Jonas",
+  "revelation": "Makkan",
+  "firstAyah": 1365,
+  "count": 109
+ },
+ {
+  "number": 11,
+  "arabicName": "هُودٍ",
+  "name": "Hud",
+  "meaning": "Hud",
+  "revelation": "Makkan",
+  "firstAyah": 1474,
+  "count": 123
+ },
+ {
+  "number": 12,
+  "arabicName": "يُوسُفَ",
+  "name": "Yusuf",
+  "meaning": "Joseph",
+  "revelation": "Makkan",
+  "firstAyah": 1597,
+  "count": 111
+ },
+ {
+  "number": 13,
+  "arabicName": "الرَّعۡدِ",
+  "name": "Ar-Ra'd",
+  "meaning": "The Thunder",
+  "revelation": "Madinan",
+  "firstAyah": 1708,
+  "count": 43
+ },
+ {
+  "number": 14,
+  "arabicName": "إِبۡرَاهِيمَ",
+  "name": "Ibrahim",
+  "meaning": "Abraham",
+  "revelation": "Makkan",
+  "firstAyah": 1751,
+  "count": 52
+ },
+ {
+  "number": 15,
+  "arabicName": "الحِجۡرِ",
+  "name": "Al-Hijr",
+  "meaning": "The Rock",
+  "revelation": "Makkan",
+  "firstAyah": 1803,
+  "count": 99
+ },
+ {
+  "number": 16,
+  "arabicName": "النَّحۡلِ",
+  "name": "An-Nahl",
+  "meaning": "The Bee",
+  "revelation": "Makkan",
+  "firstAyah": 1902,
+  "count": 128
+ },
+ {
+  "number": 17,
+  "arabicName": "الإِسۡرَاءِ",
+  "name": "Al-Israa",
+  "meaning": "The Night Journey",
+  "revelation": "Makkan",
+  "firstAyah": 2030,
+  "count": 111
+ },
+ {
+  "number": 18,
+  "arabicName": "الكَهۡفِ",
+  "name": "Al-Kahf",
+  "meaning": "The Cave",
+  "revelation": "Makkan",
+  "firstAyah": 2141,
+  "count": 110
+ },
+ {
+  "number": 19,
+  "arabicName": "مَرۡيَمَ",
+  "name": "Maryam",
+  "meaning": "Mary",
+  "revelation": "Makkan",
+  "firstAyah": 2251,
+  "count": 98
+ },
+ {
+  "number": 20,
+  "arabicName": "طه",
+  "name": "Taa-Haa",
+  "meaning": "Taa-Haa",
+  "revelation": "Makkan",
+  "firstAyah": 2349,
+  "count": 135
+ },
+ {
+  "number": 21,
+  "arabicName": "الأَنبِيَاءِ",
+  "name": "Al-Anbiyaa",
+  "meaning": "The Prophets",
+  "revelation": "Makkan",
+  "firstAyah": 2484,
+  "count": 112
+ },
+ {
+  "number": 22,
+  "arabicName": "الحَجِّ",
+  "name": "Al-Hajj",
+  "meaning": "The Pilgrimage",
+  "revelation": "Madinan",
+  "firstAyah": 2596,
+  "count": 78
+ },
+ {
+  "number": 23,
+  "arabicName": "المُؤۡمِنُونَ",
+  "name": "Al-Muminoon",
+  "meaning": "The Believers",
+  "revelation": "Makkan",
+  "firstAyah": 2674,
+  "count": 118
+ },
+ {
+  "number": 24,
+  "arabicName": "النُّورِ",
+  "name": "An-Noor",
+  "meaning": "The Light",
+  "revelation": "Madinan",
+  "firstAyah": 2792,
+  "count": 64
+ },
+ {
+  "number": 25,
+  "arabicName": "الفُرۡقَانِ",
+  "name": "Al-Furqaan",
+  "meaning": "The Criterion",
+  "revelation": "Makkan",
+  "firstAyah": 2856,
+  "count": 77
+ },
+ {
+  "number": 26,
+  "arabicName": "الشُّعَرَاءِ",
+  "name": "Ash-Shu'araa",
+  "meaning": "The Poets",
+  "revelation": "Makkan",
+  "firstAyah": 2933,
+  "count": 227
+ },
+ {
+  "number": 27,
+  "arabicName": "النَّمۡلِ",
+  "name": "An-Naml",
+  "meaning": "The Ant",
+  "revelation": "Makkan",
+  "firstAyah": 3160,
+  "count": 93
+ },
+ {
+  "number": 28,
+  "arabicName": "القَصَصِ",
+  "name": "Al-Qasas",
+  "meaning": "The Stories",
+  "revelation": "Makkan",
+  "firstAyah": 3253,
+  "count": 88
+ },
+ {
+  "number": 29,
+  "arabicName": "العَنكَبُوتِ",
+  "name": "Al-Ankaboot",
+  "meaning": "The Spider",
+  "revelation": "Makkan",
+  "firstAyah": 3341,
+  "count": 69
+ },
+ {
+  "number": 30,
+  "arabicName": "الرُّومِ",
+  "name": "Ar-Room",
+  "meaning": "The Romans",
+  "revelation": "Makkan",
+  "firstAyah": 3410,
+  "count": 60
+ },
+ {
+  "number": 31,
+  "arabicName": "لُقۡمَانَ",
+  "name": "Luqman",
+  "meaning": "Luqman",
+  "revelation": "Makkan",
+  "firstAyah": 3470,
+  "count": 34
+ },
+ {
+  "number": 32,
+  "arabicName": "السَّجۡدَةِ",
+  "name": "As-Sajda",
+  "meaning": "The Prostration",
+  "revelation": "Makkan",
+  "firstAyah": 3504,
+  "count": 30
+ },
+ {
+  "number": 33,
+  "arabicName": "الأَحۡزَابِ",
+  "name": "Al-Ahzaab",
+  "meaning": "The Clans",
+  "revelation": "Madinan",
+  "firstAyah": 3534,
+  "count": 73
+ },
+ {
+  "number": 34,
+  "arabicName": "سَبَإٍ",
+  "name": "Saba",
+  "meaning": "Sheba",
+  "revelation": "Makkan",
+  "firstAyah": 3607,
+  "count": 54
+ },
+ {
+  "number": 35,
+  "arabicName": "فَاطِرٍ",
+  "name": "Faatir",
+  "meaning": "The Originator",
+  "revelation": "Makkan",
+  "firstAyah": 3661,
+  "count": 45
+ },
+ {
+  "number": 36,
+  "arabicName": "يسٓ",
+  "name": "Yaseen",
+  "meaning": "Yaseen",
+  "revelation": "Makkan",
+  "firstAyah": 3706,
+  "count": 83
+ },
+ {
+  "number": 37,
+  "arabicName": "الصَّافَّاتِ",
+  "name": "As-Saaffaat",
+  "meaning": "Those drawn up in Ranks",
+  "revelation": "Makkan",
+  "firstAyah": 3789,
+  "count": 182
+ },
+ {
+  "number": 38,
+  "arabicName": "صٓ",
+  "name": "Saad",
+  "meaning": "The letter Saad",
+  "revelation": "Makkan",
+  "firstAyah": 3971,
+  "count": 88
+ },
+ {
+  "number": 39,
+  "arabicName": "الزُّمَرِ",
+  "name": "Az-Zumar",
+  "meaning": "The Groups",
+  "revelation": "Makkan",
+  "firstAyah": 4059,
+  "count": 75
+ },
+ {
+  "number": 40,
+  "arabicName": "غَافِرٍ",
+  "name": "Ghafir",
+  "meaning": "The Forgiver",
+  "revelation": "Makkan",
+  "firstAyah": 4134,
+  "count": 85
+ },
+ {
+  "number": 41,
+  "arabicName": "فُصِّلَتۡ",
+  "name": "Fussilat",
+  "meaning": "Explained in detail",
+  "revelation": "Makkan",
+  "firstAyah": 4219,
+  "count": 54
+ },
+ {
+  "number": 42,
+  "arabicName": "الشُّورَىٰ",
+  "name": "Ash-Shura",
+  "meaning": "Consultation",
+  "revelation": "Makkan",
+  "firstAyah": 4273,
+  "count": 53
+ },
+ {
+  "number": 43,
+  "arabicName": "الزُّخۡرُفِ",
+  "name": "Az-Zukhruf",
+  "meaning": "Ornaments of gold",
+  "revelation": "Makkan",
+  "firstAyah": 4326,
+  "count": 89
+ },
+ {
+  "number": 44,
+  "arabicName": "الدُّخَانِ",
+  "name": "Ad-Dukhaan",
+  "meaning": "The Smoke",
+  "revelation": "Makkan",
+  "firstAyah": 4415,
+  "count": 59
+ },
+ {
+  "number": 45,
+  "arabicName": "الجَاثِيَةِ",
+  "name": "Al-Jaathiya",
+  "meaning": "Crouching",
+  "revelation": "Makkan",
+  "firstAyah": 4474,
+  "count": 37
+ },
+ {
+  "number": 46,
+  "arabicName": "الأَحۡقَافِ",
+  "name": "Al-Ahqaf",
+  "meaning": "The Dunes",
+  "revelation": "Makkan",
+  "firstAyah": 4511,
+  "count": 35
+ },
+ {
+  "number": 47,
+  "arabicName": "مُحَمَّدٍ",
+  "name": "Muhammad",
+  "meaning": "Muhammad",
+  "revelation": "Madinan",
+  "firstAyah": 4546,
+  "count": 38
+ },
+ {
+  "number": 48,
+  "arabicName": "الفَتۡحِ",
+  "name": "Al-Fath",
+  "meaning": "The Victory",
+  "revelation": "Madinan",
+  "firstAyah": 4584,
+  "count": 29
+ },
+ {
+  "number": 49,
+  "arabicName": "الحُجُرَاتِ",
+  "name": "Al-Hujuraat",
+  "meaning": "The Inner Apartments",
+  "revelation": "Madinan",
+  "firstAyah": 4613,
+  "count": 18
+ },
+ {
+  "number": 50,
+  "arabicName": "قٓ",
+  "name": "Qaaf",
+  "meaning": "The letter Qaaf",
+  "revelation": "Makkan",
+  "firstAyah": 4631,
+  "count": 45
+ },
+ {
+  "number": 51,
+  "arabicName": "الذَّارِيَاتِ",
+  "name": "Adh-Dhaariyat",
+  "meaning": "The Winnowing Winds",
+  "revelation": "Makkan",
+  "firstAyah": 4676,
+  "count": 60
+ },
+ {
+  "number": 52,
+  "arabicName": "الطُّورِ",
+  "name": "At-Tur",
+  "meaning": "The Mount",
+  "revelation": "Makkan",
+  "firstAyah": 4736,
+  "count": 49
+ },
+ {
+  "number": 53,
+  "arabicName": "النَّجۡمِ",
+  "name": "An-Najm",
+  "meaning": "The Star",
+  "revelation": "Makkan",
+  "firstAyah": 4785,
+  "count": 62
+ },
+ {
+  "number": 54,
+  "arabicName": "القَمَرِ",
+  "name": "Al-Qamar",
+  "meaning": "The Moon",
+  "revelation": "Makkan",
+  "firstAyah": 4847,
+  "count": 55
+ },
+ {
+  "number": 55,
+  "arabicName": "الرَّحۡمَٰن",
+  "name": "Ar-Rahmaan",
+  "meaning": "The Beneficent",
+  "revelation": "Madinan",
+  "firstAyah": 4902,
+  "count": 78
+ },
+ {
+  "number": 56,
+  "arabicName": "الوَاقِعَةِ",
+  "name": "Al-Waaqia",
+  "meaning": "The Inevitable",
+  "revelation": "Makkan",
+  "firstAyah": 4980,
+  "count": 96
+ },
+ {
+  "number": 57,
+  "arabicName": "الحَدِيدِ",
+  "name": "Al-Hadid",
+  "meaning": "The Iron",
+  "revelation": "Madinan",
+  "firstAyah": 5076,
+  "count": 29
+ },
+ {
+  "number": 58,
+  "arabicName": "المُجَادلَةِ",
+  "name": "Al-Mujaadila",
+  "meaning": "The Pleading Woman",
+  "revelation": "Madinan",
+  "firstAyah": 5105,
+  "count": 22
+ },
+ {
+  "number": 59,
+  "arabicName": "الحَشۡرِ",
+  "name": "Al-Hashr",
+  "meaning": "The Exile",
+  "revelation": "Madinan",
+  "firstAyah": 5127,
+  "count": 24
+ },
+ {
+  "number": 60,
+  "arabicName": "المُمۡتَحنَةِ",
+  "name": "Al-Mumtahana",
+  "meaning": "She that is to be examined",
+  "revelation": "Madinan",
+  "firstAyah": 5151,
+  "count": 13
+ },
+ {
+  "number": 61,
+  "arabicName": "الصَّفِّ",
+  "name": "As-Saff",
+  "meaning": "The Ranks",
+  "revelation": "Madinan",
+  "firstAyah": 5164,
+  "count": 14
+ },
+ {
+  "number": 62,
+  "arabicName": "الجُمُعَةِ",
+  "name": "Al-Jumu'a",
+  "meaning": "Friday",
+  "revelation": "Madinan",
+  "firstAyah": 5178,
+  "count": 11
+ },
+ {
+  "number": 63,
+  "arabicName": "المُنَافِقُونَ",
+  "name": "Al-Munaafiqoon",
+  "meaning": "The Hypocrites",
+  "revelation": "Madinan",
+  "firstAyah": 5189,
+  "count": 11
+ },
+ {
+  "number": 64,
+  "arabicName": "التَّغَابُنِ",
+  "name": "At-Taghaabun",
+  "meaning": "Mutual Disillusion",
+  "revelation": "Madinan",
+  "firstAyah": 5200,
+  "count": 18
+ },
+ {
+  "number": 65,
+  "arabicName": "الطَّلَاقِ",
+  "name": "At-Talaaq",
+  "meaning": "Divorce",
+  "revelation": "Madinan",
+  "firstAyah": 5218,
+  "count": 12
+ },
+ {
+  "number": 66,
+  "arabicName": "التَّحۡرِيمِ",
+  "name": "At-Tahrim",
+  "meaning": "The Prohibition",
+  "revelation": "Madinan",
+  "firstAyah": 5230,
+  "count": 12
+ },
+ {
+  "number": 67,
+  "arabicName": "المُلۡكِ",
+  "name": "Al-Mulk",
+  "meaning": "The Sovereignty",
+  "revelation": "Makkan",
+  "firstAyah": 5242,
+  "count": 30
+ },
+ {
+  "number": 68,
+  "arabicName": "القَلَمِ",
+  "name": "Al-Qalam",
+  "meaning": "The Pen",
+  "revelation": "Makkan",
+  "firstAyah": 5272,
+  "count": 52
+ },
+ {
+  "number": 69,
+  "arabicName": "الحَاقَّةِ",
+  "name": "Al-Haaqqa",
+  "meaning": "The Reality",
+  "revelation": "Makkan",
+  "firstAyah": 5324,
+  "count": 52
+ },
+ {
+  "number": 70,
+  "arabicName": "المَعَارِجِ",
+  "name": "Al-Ma'aarij",
+  "meaning": "The Ascending Stairways",
+  "revelation": "Makkan",
+  "firstAyah": 5376,
+  "count": 44
+ },
+ {
+  "number": 71,
+  "arabicName": "نُوحٍ",
+  "name": "Nooh",
+  "meaning": "Noah",
+  "revelation": "Makkan",
+  "firstAyah": 5420,
+  "count": 28
+ },
+ {
+  "number": 72,
+  "arabicName": "الجِنِّ",
+  "name": "Al-Jinn",
+  "meaning": "The Jinn",
+  "revelation": "Makkan",
+  "firstAyah": 5448,
+  "count": 28
+ },
+ {
+  "number": 73,
+  "arabicName": "المُزَّمِّلِ",
+  "name": "Al-Muzzammil",
+  "meaning": "The Enshrouded One",
+  "revelation": "Makkan",
+  "firstAyah": 5476,
+  "count": 20
+ },
+ {
+  "number": 74,
+  "arabicName": "المُدَّثِّرِ",
+  "name": "Al-Muddaththir",
+  "meaning": "The Cloaked One",
+  "revelation": "Makkan",
+  "firstAyah": 5496,
+  "count": 56
+ },
+ {
+  "number": 75,
+  "arabicName": "القِيَامَةِ",
+  "name": "Al-Qiyaama",
+  "meaning": "The Resurrection",
+  "revelation": "Makkan",
+  "firstAyah": 5552,
+  "count": 40
+ },
+ {
+  "number": 76,
+  "arabicName": "الإِنسَانِ",
+  "name": "Al-Insaan",
+  "meaning": "Man",
+  "revelation": "Madinan",
+  "firstAyah": 5592,
+  "count": 31
+ },
+ {
+  "number": 77,
+  "arabicName": "المُرۡسَلَاتِ",
+  "name": "Al-Mursalaat",
+  "meaning": "The Emissaries",
+  "revelation": "Makkan",
+  "firstAyah": 5623,
+  "count": 50
+ },
+ {
+  "number": 78,
+  "arabicName": "النَّبَإِ",
+  "name": "An-Naba",
+  "meaning": "The Announcement",
+  "revelation": "Makkan",
+  "firstAyah": 5673,
+  "count": 40
+ },
+ {
+  "number": 79,
+  "arabicName": "النَّازِعَاتِ",
+  "name": "An-Naazi'aat",
+  "meaning": "Those who drag forth",
+  "revelation": "Makkan",
+  "firstAyah": 5713,
+  "count": 46
+ },
+ {
+  "number": 80,
+  "arabicName": "عَبَسَ",
+  "name": "Abasa",
+  "meaning": "He frowned",
+  "revelation": "Makkan",
+  "firstAyah": 5759,
+  "count": 42
+ },
+ {
+  "number": 81,
+  "arabicName": "التَّكۡوِيرِ",
+  "name": "At-Takwir",
+  "meaning": "The Overthrowing",
+  "revelation": "Makkan",
+  "firstAyah": 5801,
+  "count": 29
+ },
+ {
+  "number": 82,
+  "arabicName": "الانفِطَارِ",
+  "name": "Al-Infitaar",
+  "meaning": "The Cleaving",
+  "revelation": "Makkan",
+  "firstAyah": 5830,
+  "count": 19
+ },
+ {
+  "number": 83,
+  "arabicName": "المُطَفِّفِينَ",
+  "name": "Al-Mutaffifin",
+  "meaning": "Defrauding",
+  "revelation": "Makkan",
+  "firstAyah": 5849,
+  "count": 36
+ },
+ {
+  "number": 84,
+  "arabicName": "الانشِقَاقِ",
+  "name": "Al-Inshiqaaq",
+  "meaning": "The Splitting Open",
+  "revelation": "Makkan",
+  "firstAyah": 5885,
+  "count": 25
+ },
+ {
+  "number": 85,
+  "arabicName": "البُرُوجِ",
+  "name": "Al-Burooj",
+  "meaning": "The Constellations",
+  "revelation": "Makkan",
+  "firstAyah": 5910,
+  "count": 22
+ },
+ {
+  "number": 86,
+  "arabicName": "الطَّارِقِ",
+  "name": "At-Taariq",
+  "meaning": "The Morning Star",
+  "revelation": "Makkan",
+  "firstAyah": 5932,
+  "count": 17
+ },
+ {
+  "number": 87,
+  "arabicName": "الأَعۡلَىٰ",
+  "name": "Al-A'laa",
+  "meaning": "The Most High",
+  "revelation": "Makkan",
+  "firstAyah": 5949,
+  "count": 19
+ },
+ {
+  "number": 88,
+  "arabicName": "الغَاشِيَةِ",
+  "name": "Al-Ghaashiya",
+  "meaning": "The Overwhelming",
+  "revelation": "Makkan",
+  "firstAyah": 5968,
+  "count": 26
+ },
+ {
+  "number": 89,
+  "arabicName": "الفَجۡرِ",
+  "name": "Al-Fajr",
+  "meaning": "The Dawn",
+  "revelation": "Makkan",
+  "firstAyah": 5994,
+  "count": 30
+ },
+ {
+  "number": 90,
+  "arabicName": "البَلَدِ",
+  "name": "Al-Balad",
+  "meaning": "The City",
+  "revelation": "Makkan",
+  "firstAyah": 6024,
+  "count": 20
+ },
+ {
+  "number": 91,
+  "arabicName": "الشَّمۡسِ",
+  "name": "Ash-Shams",
+  "meaning": "The Sun",
+  "revelation": "Makkan",
+  "firstAyah": 6044,
+  "count": 15
+ },
+ {
+  "number": 92,
+  "arabicName": "اللَّيۡلِ",
+  "name": "Al-Lail",
+  "meaning": "The Night",
+  "revelation": "Makkan",
+  "firstAyah": 6059,
+  "count": 21
+ },
+ {
+  "number": 93,
+  "arabicName": "الضُّحَىٰ",
+  "name": "Ad-Dhuhaa",
+  "meaning": "The Morning Hours",
+  "revelation": "Makkan",
+  "firstAyah": 6080,
+  "count": 11
+ },
+ {
+  "number": 94,
+  "arabicName": "الشَّرۡحِ",
+  "name": "Ash-Sharh",
+  "meaning": "The Consolation",
+  "revelation": "Makkan",
+  "firstAyah": 6091,
+  "count": 8
+ },
+ {
+  "number": 95,
+  "arabicName": "التِّينِ",
+  "name": "At-Tin",
+  "meaning": "The Fig",
+  "revelation": "Makkan",
+  "firstAyah": 6099,
+  "count": 8
+ },
+ {
+  "number": 96,
+  "arabicName": "العَلَقِ",
+  "name": "Al-Alaq",
+  "meaning": "The Clot",
+  "revelation": "Makkan",
+  "firstAyah": 6107,
+  "count": 19
+ },
+ {
+  "number": 97,
+  "arabicName": "القَدۡرِ",
+  "name": "Al-Qadr",
+  "meaning": "The Power, Fate",
+  "revelation": "Makkan",
+  "firstAyah": 6126,
+  "count": 5
+ },
+ {
+  "number": 98,
+  "arabicName": "البَيِّنَةِ",
+  "name": "Al-Bayyina",
+  "meaning": "The Evidence",
+  "revelation": "Madinan",
+  "firstAyah": 6131,
+  "count": 8
+ },
+ {
+  "number": 99,
+  "arabicName": "الزَّلۡزَلَةِ",
+  "name": "Az-Zalzala",
+  "meaning": "The Earthquake",
+  "revelation": "Madinan",
+  "firstAyah": 6139,
+  "count": 8
+ },
+ {
+  "number": 100,
+  "arabicName": "العَادِيَاتِ",
+  "name": "Al-Aadiyaat",
+  "meaning": "The Chargers",
+  "revelation": "Makkan",
+  "firstAyah": 6147,
+  "count": 11
+ },
+ {
+  "number": 101,
+  "arabicName": "القَارِعَةِ",
+  "name": "Al-Qaari'a",
+  "meaning": "The Calamity",
+  "revelation": "Makkan",
+  "firstAyah": 6158,
+  "count": 11
+ },
+ {
+  "number": 102,
+  "arabicName": "التَّكَاثُرِ",
+  "name": "At-Takaathur",
+  "meaning": "Competition",
+  "revelation": "Makkan",
+  "firstAyah": 6169,
+  "count": 8
+ },
+ {
+  "number": 103,
+  "arabicName": "العَصۡرِ",
+  "name": "Al-Asr",
+  "meaning": "The Declining Day, Epoch",
+  "revelation": "Makkan",
+  "firstAyah": 6177,
+  "count": 3
+ },
+ {
+  "number": 104,
+  "arabicName": "الهُمَزَةِ",
+  "name": "Al-Humaza",
+  "meaning": "The Traducer",
+  "revelation": "Makkan",
+  "firstAyah": 6180,
+  "count": 9
+ },
+ {
+  "number": 105,
+  "arabicName": "الفِيلِ",
+  "name": "Al-Fil",
+  "meaning": "The Elephant",
+  "revelation": "Makkan",
+  "firstAyah": 6189,
+  "count": 5
+ },
+ {
+  "number": 106,
+  "arabicName": "قُرَيۡشٍ",
+  "name": "Quraish",
+  "meaning": "Quraysh",
+  "revelation": "Makkan",
+  "firstAyah": 6194,
+  "count": 4
+ },
+ {
+  "number": 107,
+  "arabicName": "المَاعُونِ",
+  "name": "Al-Maa'un",
+  "meaning": "Almsgiving",
+  "revelation": "Makkan",
+  "firstAyah": 6198,
+  "count": 7
+ },
+ {
+  "number": 108,
+  "arabicName": "الكَوۡثَرِ",
+  "name": "Al-Kawthar",
+  "meaning": "Abundance",
+  "revelation": "Makkan",
+  "firstAyah": 6205,
+  "count": 3
+ },
+ {
+  "number": 109,
+  "arabicName": "الكَافِرُونَ",
+  "name": "Al-Kaafiroon",
+  "meaning": "The Disbelievers",
+  "revelation": "Makkan",
+  "firstAyah": 6208,
+  "count": 6
+ },
+ {
+  "number": 110,
+  "arabicName": "النَّصۡرِ",
+  "name": "An-Nasr",
+  "meaning": "Divine Support",
+  "revelation": "Madinan",
+  "firstAyah": 6214,
+  "count": 3
+ },
+ {
+  "number": 111,
+  "arabicName": "المَسَدِ",
+  "name": "Al-Masad",
+  "meaning": "The Palm Fibre",
+  "revelation": "Makkan",
+  "firstAyah": 6217,
+  "count": 5
+ },
+ {
+  "number": 112,
+  "arabicName": "الإِخۡلَاصِ",
+  "name": "Al-Ikhlaas",
+  "meaning": "Sincerity",
+  "revelation": "Makkan",
+  "firstAyah": 6222,
+  "count": 4
+ },
+ {
+  "number": 113,
+  "arabicName": "الفَلَقِ",
+  "name": "Al-Falaq",
+  "meaning": "The Dawn",
+  "revelation": "Makkan",
+  "firstAyah": 6226,
+  "count": 5
+ },
+ {
+  "number": 114,
+  "arabicName": "النَّاسِ",
+  "name": "An-Naas",
+  "meaning": "Mankind",
+  "revelation": "Makkan",
+  "firstAyah": 6231,
+  "count": 6
+ }
+]

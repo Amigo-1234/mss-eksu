@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ Tokens */
+@theme {
+  --color-emerald: #073d30;
+  --color-emerald-dark: #052c23;
+  --color-forest: #116149;
+  --color-sage: #e6f1eb;
+  --color-sage-deep: #c9ded3;
+  --color-gold: #c6a15b;
+  --color-gold-light: #e3cb97;
+  --color-gold-ink: #7d5f22; /* gold that passes AA as text on ivory */
+  --color-ivory: #faf9f5;
+  --color-stone: #efece2;
+  --color-ink: #17251f;
+  --color-muted: #4d5d55;
+  --color-line: #dcd8ca;
+  --color-laterite: #a8472a; /* the red earth of Ado-Ekiti */
+
+  --color-burgundy: #450c1b;
+  --color-burgundy-dark: #300812;
+  --color-wine: #6d1a2e;
+  --color-champagne: #e6cf9f;
+  --color-cream: #fbf4e6;
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-arabic: var(--font-amiri), "Traditional Arabic", serif;
+
+  --text-hero: clamp(2.2rem, min(0.8rem + 7.6vw, max(11.6svh, 2.6rem)), 7rem);
+  --text-hero--line-height: 0.94;
+  --text-title: clamp(2.35rem, 1.5rem + 3.4vw, 4.6rem);
+  --text-title--line-height: 1;
+  --text-heading: clamp(1.75rem, 1.35rem + 1.5vw, 2.6rem);
+  --text-heading--line-height: 1.08;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-lift: 0 1px 2px rgb(23 37 31 / 0.05), 0 18px 40px -20px rgb(23 37 31 / 0.28);
+  --breakpoint-xs: 25rem;
+}
+
+/* -------------------------------------------------------------------- Base */
+@layer base {
+  html {
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-ivory);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  ::selection { background: var(--color-gold-light); color: var(--color-ink); }
+  button, [role="button"], summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+}
+
+/* Height of the phone navigation, so nothing is ever hidden behind it. */
+:root { --dock: calc(3.8rem + env(safe-area-inset-bottom)); }
+@media (min-width: 64rem) { :root { --dock: 0px; } }
+
+/* --------------------------------------------------------------- Utilities */
+@utility shell {
+  width: 100%;
+  max-width: 84rem;
+  margin-inline: auto;
+  padding-inline: max(1.25rem, env(safe-area-inset-left)) max(1.25rem, env(safe-area-inset-right));
+  @media (min-width: 48rem) { padding-inline: 2.5rem; }
+  @media (min-width: 80rem) { padding-inline: 4rem; }
+}
+@utility section { padding-block: clamp(4.5rem, 3rem + 6vw, 8.5rem); }
+
+@utility display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.022em;
+  /* A feature setting, so the tabular-nums utility cannot switch it off. */
+  font-feature-settings: "lnum";
+}
+@utility arabic {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  /* Amiri carries tall marks: a generous line box stops them being clipped. */
+  line-height: 2.15;
+  letter-spacing: 0;
+}
+@utility link-line {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1px no-repeat;
+  padding-bottom: 0.15em;
+  transition: background-size 0.45s var(--ease-out-soft);
+  &:hover { background-size: 0 1px; background-position: 100% 100%; }
+}
+/* Star-and-cross lattice, tinted by the current text colour. */
+@utility khatam {
+  background-color: currentColor;
+  mask-image: url("/patterns/khatam.svg");
+  mask-size: 72px;
+  pointer-events: none;
+}
+/* A run of small arches used where one section hands over to the next. */
+@utility arcade-edge {
+  height: 28px;
+  background-color: currentColor;
+  mask: url("/patterns/arcade.svg") center top / 48px 28px repeat-x;
+  pointer-events: none;
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+/* ------------------------------------------------------------------ Motion */
+@layer utilities {
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+
+    /* Hero entrance. Pure CSS, so it never waits for JavaScript. */
+    .rise { animation: rise 0.9s var(--ease-out-soft) both; animation-delay: var(--d, 0ms); }
+    .line-up > span { display: block; animation: line-up 1s var(--ease-out-soft) both; animation-delay: var(--d, 0ms); }
+    .open-arch { animation: open-arch 1.3s var(--ease-out-soft) both; animation-delay: var(--d, 0ms); }
+    .settle { animation: settle 1.8s var(--ease-out-soft) both; animation-delay: var(--d, 0ms); }
+    .draw { stroke-dasharray: 1; animation: draw 2.2s var(--ease-out-soft) both; animation-delay: var(--d, 0ms); }
+
+    /* Scroll-linked entrances: progressive enhancement, no observers, no JS. */
+    @supports (animation-timeline: view()) {
+      .reveal { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+      .unveil { animation: open-arch linear both; animation-timeline: view(); animation-range: entry 5% entry 75%; }
+      .draw-in { stroke-dasharray: 1; animation: draw linear both; animation-timeline: view(); animation-range: entry 10% cover 45%; }
+      .turn { animation: turn linear both; animation-timeline: view(); }
+      .read-progress { position: fixed; inset: 0 0 auto; z-index: 45; height: 3px; background: var(--color-gold); transform-origin: 0 50%; animation: read-progress linear both; animation-timeline: scroll(root); }
+      .drift { animation: drift linear both; animation-timeline: view(); }
+    }
+  }
+}
+/* Hides the line below its own baseline only; long lines may run past the column. */
+.line-up { display: block; clip-path: inset(-0.12em -4em -0.2em); }
+
+@keyframes rise { from { opacity: 0; transform: translateY(22px); } }
+@keyframes line-up { from { transform: translateY(108%); } }
+@keyframes open-arch { from { clip-path: inset(100% -8% -8% -8%); } to { clip-path: inset(-8% -8% -8% -8%); } }
+@keyframes read-progress { from { transform: scaleX(0); } }
+@keyframes settle { from { transform: scale(1.09); } }
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes turn { from { transform: rotate(-14deg); } to { transform: rotate(14deg); } }
+@keyframes drift { from { transform: translateY(-4%); } to { transform: translateY(4%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* ------------------------------------------------------------------- Print */
+@media print {
+  header, footer, .no-print { display: none !important; }
+  body { background: #fff; }
+}
+
+@keyframes acc-down { from { height: 0; } to { height: var(--radix-accordion-content-height); } }
+@keyframes acc-up { from { height: var(--radix-accordion-content-height); } to { height: 0; } }
+@keyframes step-next { from { opacity: 0; transform: translateX(28px); } }
+@keyframes step-back { from { opacity: 0; transform: translateX(-28px); } }
+@keyframes sheet-in { from { transform: translateY(100%); } }
+@keyframes fade-in { from { opacity: 0; } }
+@keyframes fade-out { to { opacity: 0; } }
+@keyframes panel-in { from { opacity: 0; transform: translateY(-8px); } }
+
+.no-announcement [data-announcement] { display: none; }
